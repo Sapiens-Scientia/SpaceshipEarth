@@ -53,6 +53,9 @@ export function Footer() {
             Fuller Institute <span aria-hidden="true">↗</span>
           </a>
         </div>
+        <a className="site-footer__maker" href="https://bnpndk.com" target="_blank" rel="noreferrer">
+          Made by bnpndk <span aria-hidden="true">↗</span>
+        </a>
         <a className="site-footer__top-link" href="#top">
           Back to top
           <ArrowIcon className="site-footer__top-icon" />
